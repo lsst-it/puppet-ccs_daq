@@ -4,6 +4,25 @@ All notable changes to this project will be documented in this file.
 Each new release typically also includes the latest modulesync defaults.
 These should not affect the functionality of the module.
 
+## [v2.0.0](https://github.com/lsst-it/puppet-ccs_daq/tree/v2.0.0) (2026-12-03)
+
+[Full Changelog](https://github.com/lsst-it/puppet-ccs_daq/compare/v1.1.0...v2.0.0)
+
+**Breaking changes:**
+
+- drop puppet 7 [\#48](https://github.com/lsst-it/puppet-ccs_daq/pull/48) ([glennmorris](https://github.com/glennmorris))
+
+**Implemented enhancements:**
+
+- Update dependency lsst/daq to v3 [\#52](https://github.com/lsst-it/puppet-ccs_daq/pull/52) ([renovate[bot]](https://github.com/apps/renovate))
+- Update actions/labeler action to v7 [\#50](https://github.com/lsst-it/puppet-ccs_daq/pull/50) ([renovate[bot]](https://github.com/apps/renovate))
+- Update actions/checkout action to v7 [\#49](https://github.com/lsst-it/puppet-ccs_daq/pull/49) ([renovate[bot]](https://github.com/apps/renovate))
+- Update dependency voxpupuli-test to v14 [\#47](https://github.com/lsst-it/puppet-ccs_daq/pull/47) ([renovate[bot]](https://github.com/apps/renovate))
+- Update dependency puppet\_metadata to v6 [\#46](https://github.com/lsst-it/puppet-ccs_daq/pull/46) ([renovate[bot]](https://github.com/apps/renovate))
+- Update actions/checkout action to v6 [\#45](https://github.com/lsst-it/puppet-ccs_daq/pull/45) ([renovate[bot]](https://github.com/apps/renovate))
+- Update actions/labeler action to v6 [\#40](https://github.com/lsst-it/puppet-ccs_daq/pull/40) ([renovate[bot]](https://github.com/apps/renovate))
+- \(puppet-ccs\_daq\) add license file [\#27](https://github.com/lsst-it/puppet-ccs_daq/pull/27) ([dtapiacl](https://github.com/dtapiacl))
+
 ## [v1.1.0](https://github.com/lsst-it/puppet-ccs_daq/tree/v1.1.0) (2023-08-22)
 
 [Full Changelog](https://github.com/lsst-it/puppet-ccs_daq/compare/v1.0.1...v1.1.0)
