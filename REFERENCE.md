@@ -65,4 +65,3 @@ Data type: `Boolean`
 If true, do not include "instrument-" in the /etc/ccs/*.app names.
 
 Default value: `false`
-
